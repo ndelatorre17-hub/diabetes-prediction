@@ -16,21 +16,33 @@ Artificial Neural Network (ANN): Deep learning classification model built using 
 Project Steps:
 
 1.Data loading and exploration
+
 2.Data cleaning and preprocessing
+
 3.Exploratory data analysis and visualization
+
 4.KNN model development and evaluation
+
 5.Deep learning model development and evaluation
+
 6.Hyperparameter tuning
+
 7.Model performance comparison
 
 Tools and Libraries:
 
 1.Python
+
 2.Pandas
+
 3.NumPy
+
 4.Matplotlib
+
 5.Seaborn
+
 6.Scikit-learn
+
 7.TensorFlow and Keras
 
 Purpose:
