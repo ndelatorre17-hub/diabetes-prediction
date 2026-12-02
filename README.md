@@ -14,6 +14,7 @@ K-Nearest Neighbors (KNN): Traditional machine learning classification model.
 Artificial Neural Network (ANN): Deep learning classification model built using TensorFlow and Keras.
 
 Project Steps:
+
 1.Data loading and exploration
 2.Data cleaning and preprocessing
 3.Exploratory data analysis and visualization
@@ -23,6 +24,7 @@ Project Steps:
 7.Model performance comparison
 
 Tools and Libraries:
+
 1.Python
 2.Pandas
 3.NumPy
