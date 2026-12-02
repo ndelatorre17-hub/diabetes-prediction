@@ -14,35 +14,22 @@ K-Nearest Neighbors (KNN): Traditional machine learning classification model.
 Artificial Neural Network (ANN): Deep learning classification model built using TensorFlow and Keras.
 
 Project Steps:
-Data loading and exploration
+1.Data loading and exploration
+2.Data cleaning and preprocessing
+3.Exploratory data analysis and visualization
+4.KNN model development and evaluation
+5.Deep learning model development and evaluation
+6.Hyperparameter tuning
+7.Model performance comparison
 
-Data cleaning and preprocessing
-
-Exploratory data analysis and visualization
-
-KNN model development and evaluation
-
-Deep learning model development and evaluation
-
-Hyperparameter tuning
-
-Model performance comparison
-
-Tools and Libraries
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-Scikit-learn
-
-TensorFlow and Keras
+Tools and Libraries:
+1.Python
+2.Pandas
+3.NumPy
+4.Matplotlib
+5.Seaborn
+6.Scikit-learn
+7.TensorFlow and Keras
 
 Purpose:
 The goal is to compare traditional machine learning and deep learning approaches for a diabetes classification task.
