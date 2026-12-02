@@ -1,13 +1,13 @@
 # diabetes-prediction
 Diabetes prediction using KNN and deep learning models.
 
-Project Overview
+Project Overview:
 This project uses machine learning and deep learning techniques to predict diabetes using patient health-related measurements.
 
-Dataset
+Dataset:
 The dataset contains 768 records and 9 columns, including information such as glucose, blood pressure, BMI, age, and diabetes outcome.
 
-Models Used
+Models Used:
 
 K-Nearest Neighbors (KNN): Traditional machine learning classification model.
 
